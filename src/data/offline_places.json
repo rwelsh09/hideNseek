@@ -2,7 +2,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-        "timestamp_osm_base": "2026-11-23T04:39:20Z",
+        "timestamp_osm_base": "2026-11-30T05:00:33Z",
         "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -477,6 +477,7 @@
                 "addr:street": "St. George's Drive NE",
                 "building": "yes",
                 "email": "info@sparkscience.ca",
+                "fee": "yes",
                 "museum": "science",
                 "name": "TELUS Spark Science Centre",
                 "phone": "+1-403-817-6800",
@@ -937,7 +938,7 @@
                 "addr:postcode": "T2K 4Y5",
                 "addr:street": "Centre Street N",
                 "amenity": "library",
-                "name": "Calgary Public Library - Judith Umbach branch (Thorncliffe)",
+                "name": "Calgary Public Library - Judith Ubach branch (Thorncliffe)",
                 "operator": "Calgary Public Library",
                 "operator:short": "CPL",
                 "operator:type": "public",
@@ -957,6 +958,23 @@
                 "operator:short": "CPL",
                 "operator:type": "public",
                 "operator:wikidata": "Q5019701"
+            }
+        },
+        {
+            "type": "node",
+            "id": 298502206,
+            "lat": 50.9760373,
+            "lon": -114.0151944,
+            "tags": {
+                "amenity": "fast_food",
+                "brand": "McDonald's",
+                "brand:wikidata": "Q38076",
+                "brand:wikipedia": "en:McDonald's",
+                "cuisine": "burger",
+                "drive_through": "yes",
+                "name": "McDonald's",
+                "takeaway": "yes",
+                "website": "http://www.mcdonalds.ca/"
             }
         },
         {
@@ -1069,9 +1087,7 @@
                 "brand:wikipedia": "en:McDonald's",
                 "cuisine": "burger",
                 "drive_through": "no",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
-                "outdoor_seating": "no",
                 "takeaway": "yes",
                 "website": "http://www.mcdonalds.ca/"
             }
@@ -1116,10 +1132,8 @@
                 "brand:wikipedia": "en:McDonald's",
                 "cuisine": "burger",
                 "drive_through": "yes",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
                 "opening_hours": "24/7",
-                "outdoor_seating": "yes",
                 "takeaway": "yes",
                 "website": "http://www.mcdonalds.ca/"
             }
@@ -1226,7 +1240,6 @@
                 "addr:housenumber": "360",
                 "addr:street": "8 Street SW",
                 "amenity": "fire_station",
-                "check_date": "2026-08-23",
                 "name": "Fire Station 6 (Eau Claire)",
                 "operator": "Calgary Fire Department",
                 "operator:wikidata": "Q5019670",
@@ -1236,13 +1249,9 @@
         {
             "type": "node",
             "id": 4274844433,
-            "lat": 51.1533131,
-            "lon": -114.0286483,
+            "lat": 51.1533354,
+            "lon": -114.0285479,
             "tags": {
-                "addr:city": "Calgary",
-                "addr:housenumber": "11155",
-                "addr:province": "AB",
-                "addr:street": "14 Street NE",
                 "amenity": "fast_food",
                 "brand": "McDonald's",
                 "brand:wikidata": "Q38076",
@@ -1376,18 +1385,11 @@
             "lat": 51.0799834,
             "lon": -114.1293137,
             "tags": {
-                "addr:housenumber": "2500",
-                "addr:postcode": "T2N 1N4",
-                "addr:street": "University Dr NW",
                 "amenity": "library",
-                "check_date": "2026-08-06",
-                "email": "gallagher@ucalgary.libanswers.com",
                 "name": "Gallagher Library",
                 "opening_hours": "Mo-Fr 07:00-19:00; Sa-Su 12:00-16:00; PH off",
                 "operator": "University of Calgary Department of Geoscience",
-                "phone": "+1-403-220-6042",
-                "ref:isil": "CA-ACU",
-                "website": "https://library.ucalgary.ca/branches/gallagher-library"
+                "ref:isil": "CA-ACU"
             }
         },
         {
@@ -1484,10 +1486,7 @@
             "lon": -113.9458061,
             "tags": {
                 "amenity": "library",
-                "check_date": "2026-07-26",
-                "check_date:opening_hours": "2026-07-26",
-                "name": "Seton Calgary Public Library",
-                "opening_hours": "Mo-Fr 09:00-21:00; Sa 09:00-17:00; Su 12:00-17:00"
+                "name": "Seton Calgary Public Library"
             }
         },
         {
@@ -1585,10 +1584,8 @@
                 "brand:wikidata": "Q38076",
                 "cuisine": "burger",
                 "drive_through": "no",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
                 "opening_hours": "Mo-Su 07:00-22:00",
-                "outdoor_seating": "no",
                 "takeaway": "yes"
             }
         },
@@ -1641,37 +1638,6 @@
             }
         },
         {
-            "type": "node",
-            "id": 14077527301,
-            "lat": 51.06618,
-            "lon": -114.13432,
-            "tags": {
-                "addr:housenumber": "3330",
-                "addr:postcode": "T2N 1N4",
-                "addr:street": "Hospital Drive NW",
-                "amenity": "library",
-                "check_date": "2026-08-06",
-                "name": "Health Sciences Library",
-                "phone": "+1-403-220-6855",
-                "website": "https://library.ucalgary.ca/hours/"
-            }
-        },
-        {
-            "type": "node",
-            "id": 14138435565,
-            "lat": 50.9407915,
-            "lon": -114.1478795,
-            "tags": {
-                "amenity": "construction",
-                "brand": "McDonald's",
-                "brand:wikidata": "Q38076",
-                "construction": "fast_food",
-                "cuisine": "burger",
-                "name": "McDonald's",
-                "takeaway": "yes"
-            }
-        },
-        {
             "type": "way",
             "id": 23395193,
             "center": {
@@ -1690,7 +1656,6 @@
                 "addr:postcode": "T3G 2R2",
                 "addr:province": "Alberta",
                 "addr:street": "Crowfoot Way NW",
-                "air_conditioning": "yes",
                 "amenity": "fast_food",
                 "brand": "McDonald's",
                 "brand:wikidata": "Q38076",
@@ -1699,11 +1664,9 @@
                 "check_date": "2025-07-13",
                 "cuisine": "burger",
                 "drive_through": "yes",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
                 "opening_hours": "Mo-Su 05:00-24:00",
                 "opening_hours:drive_through": "24/7",
-                "outdoor_seating": "no",
                 "phone": "+1 403-241-1785",
                 "source": "City of Calgary Digital Aerial Survey building roof outlines",
                 "takeaway": "yes",
@@ -1841,9 +1804,7 @@
                 "building": "retail",
                 "cuisine": "burger",
                 "drive_through": "yes",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
-                "outdoor_seating": "yes",
                 "takeaway": "yes",
                 "website": "http://www.mcdonalds.ca/"
             }
@@ -1913,33 +1874,6 @@
                 "source": "Yahoo",
                 "takeaway": "yes",
                 "website": "https://www.mcdonalds.com/ca/en-ca.html"
-            }
-        },
-        {
-            "type": "way",
-            "id": 117223175,
-            "center": {
-                "lat": 50.9760543,
-                "lon": -114.0151061
-            },
-            "nodes": [
-                298502206, 12712272479, 12712272478, 1320371428, 12712272477,
-                12712272476, 1320371449, 12712272475, 12712272474, 12712272473,
-                12712272472, 1320371453, 1320371432, 12712272471, 12712272470,
-                12712272469, 298502206
-            ],
-            "tags": {
-                "amenity": "fast_food",
-                "brand": "McDonald's",
-                "brand:wikidata": "Q38076",
-                "brand:wikipedia": "en:McDonald's",
-                "building": "commercial",
-                "cuisine": "burger",
-                "drive_through": "yes",
-                "name": "McDonald's",
-                "source": "City of Calgary Digital Aerial Survey building roof outlines",
-                "takeaway": "yes",
-                "website": "http://www.mcdonalds.ca/"
             }
         },
         {
@@ -2022,7 +1956,6 @@
                 "brand:wikidata": "Q38076",
                 "brand:wikipedia": "en:McDonald's",
                 "building": "retail",
-                "check_date:opening_hours": "2026-10-11",
                 "cuisine": "burger",
                 "drive_through": "no",
                 "name": "McDonald's",
@@ -2042,8 +1975,8 @@
             "nodes": [
                 1803147019, 2274463048, 1803147027, 2274463045, 12717513075,
                 12717513074, 1803147025, 12717513073, 12717513072, 12717513071,
-                12717513070, 1803147047, 12717513069, 14174799511, 12717513068,
-                12717513067, 14174799510, 12717513066, 1803147019
+                12717513070, 1803147047, 12717513069, 12717513068, 12717513067,
+                12717513066, 1803147019
             ],
             "tags": {
                 "addr:city": "Calgary",
@@ -2161,7 +2094,6 @@
             "tags": {
                 "addr:city": "Calgary",
                 "addr:housenumber": "1991",
-                "addr:province": "AB",
                 "addr:street": "18 Avenue NE",
                 "amenity": "fire_station",
                 "building": "yes",
@@ -2492,7 +2424,7 @@
                 "addr:housenumber": "2607",
                 "addr:street": "106 Avenue SW",
                 "amenity": "fire_station",
-                "building": "fire_station",
+                "building": "yes",
                 "building:levels": "2",
                 "check_date": "2025-08-20",
                 "name": "Fire Station 24 (Cedarbrae)",
@@ -2624,18 +2556,14 @@
                 "addr:province": "Alberta",
                 "addr:street": "Northmount Drive NW",
                 "amenity": "library",
-                "building": "library",
-                "check_date": "2026-11-17",
-                "internet_access": "yes",
-                "internet_access:fee": "no",
-                "name": "Nose Hill Library",
-                "opening_hours": "Mo-Th 09:00-21:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 12:00-17:00; Jan 01 off; Feb Mo[3] 12:00-17:00; easter -2 days off; May 18-24 Mo off; Jul 01 off; Aug Mo[1] off; Sep Mo[1] off; Oct Mo[2] off; Dec 24,31 17:00-24:00 off; Sep 30,Nov 11,Dec 25-26 off",
+                "building": "commercial",
+                "name": "Calgary Public Library - Nose Hill",
+                "opening_hours": "Mo-Th 09:00-21:00; Fr 09:00-18:00; Sa 09:00-17:00; Su 12:00-17:00",
                 "operator": "Calgary Public Library",
                 "operator:short": "CPL",
                 "operator:type": "public",
                 "operator:wikidata": "Q5019701",
-                "website": "https://calgarylibrary.ca/locations/NOSE/",
-                "wheelchair": "yes"
+                "website": "https://calgarylibrary.ca/locations/NOSE/"
             }
         },
         {
@@ -2751,15 +2679,12 @@
             "tags": {
                 "addr:city": "Calgary",
                 "addr:housenumber": "2727",
-                "addr:province": "AB",
                 "addr:street": "26 Avenue SE",
                 "amenity": "fire_station",
                 "building": "yes",
                 "name": "Fire Station 23 (Southview)",
                 "operator": "Calgary Fire Department",
-                "operator:wikidata": "Q5019670",
-                "phone": "+1 403-268-2489",
-                "website": "https://www.calgary.ca/our-services/fire/station-locations.html"
+                "operator:wikidata": "Q5019670"
             }
         },
         {
@@ -2967,9 +2892,7 @@
                 "building": "yes",
                 "cuisine": "burger",
                 "drive_through": "yes",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
-                "outdoor_seating": "no",
                 "takeaway": "yes"
             }
         },
@@ -3028,19 +2951,17 @@
             "type": "way",
             "id": 489464841,
             "center": {
-                "lat": 51.0629459,
-                "lon": -113.9829703
+                "lat": 51.0629432,
+                "lon": -113.9829426
             },
             "nodes": [
-                4816989496, 7036124209, 4816989497, 14165104215, 4816989498,
-                4816989499, 4816989500, 4816989501, 4816989502, 4816989503,
-                4816989504, 4816989505, 4816989506, 4816989507, 4816989508,
-                4816989509, 4816989510, 4816989511, 4816989512, 4816989513,
-                4816989514, 4816989515, 4816989516, 4816989517, 4816989518,
-                4816989519, 4816989496
+                4816989496, 4816989497, 4816989498, 4816989499, 4816989500,
+                4816989501, 4816989502, 4816989503, 4816989504, 4816989505,
+                4816989506, 4816989507, 4816989508, 4816989509, 4816989510,
+                4816989511, 4816989512, 4816989513, 4816989514, 4816989515,
+                4816989516, 4816989517, 4816989518, 4816989519, 4816989496
             ],
             "tags": {
-                "air_conditioning": "yes",
                 "amenity": "fast_food",
                 "brand": "McDonald's",
                 "brand:wikidata": "Q38076",
@@ -3048,10 +2969,7 @@
                 "building": "yes",
                 "cuisine": "burger",
                 "drive_through": "yes",
-                "indoor_seating": "yes",
                 "name": "McDonald's",
-                "opening_hours": "24/7",
-                "outdoor_seating": "no",
                 "takeaway": "yes"
             }
         },
@@ -3155,9 +3073,9 @@
                 "lon": -114.1386839
             },
             "nodes": [
-                5233511835, 5233511836, 5268534660, 14170068679, 5268534659,
-                5268534658, 5268534657, 5233511837, 5233511838, 5268534655,
-                5268534656, 14170068678, 5233511835
+                5233511835, 5233511836, 5268534660, 5268534659, 5268534658,
+                5268534657, 5233511837, 5233511838, 5268534655, 5268534656,
+                5233511835
             ],
             "tags": {
                 "addr:city": "Calgary",
@@ -3251,8 +3169,6 @@
                 9456081637, 9456081636, 6465384474
             ],
             "tags": {
-                "addr:housenumber": "222",
-                "addr:street": "Aviation Boulevard NE",
                 "amenity": "fast_food",
                 "brand": "McDonald's",
                 "brand:wikidata": "Q38076",
@@ -3328,7 +3244,6 @@
                 "building": "retail",
                 "cuisine": "burger",
                 "drive_through": "yes",
-                "height": "4",
                 "name": "McDonald's",
                 "takeaway": "yes"
             }
@@ -3506,7 +3421,7 @@
                 "building": "yes",
                 "name": "Fire Station 8 (Rosscarrock)",
                 "note": "City of Calgary rooflines - aquisition date - 2024-06-12T22:39:34.000Z",
-                "operator": "Calgary Fire Department",
+                "operator": "City of Calgary",
                 "operator:wikidata": "Q5019670",
                 "operator:wikipedia": "en:Calgary Fire Department"
             }
@@ -3741,7 +3656,6 @@
                 "addr:unit": "110",
                 "amenity": "fire_station",
                 "area": "yes",
-                "height": "10",
                 "name": "Fire Station 27 (Stonegate Landing)",
                 "operator": "Calgary Fire Department",
                 "operator:wikidata": "Q5019670"
@@ -6168,15 +6082,16 @@
             "lat": 51.0876835,
             "lon": -114.072497,
             "tags": {
+                "addr:city": "Calgary",
                 "addr:housenumber": "4105",
+                "addr:postcode": "T2K 1A3",
+                "addr:province": "Alberta",
                 "addr:street": "4 Street NW",
                 "addr:unit": "1",
                 "amenity": "pub",
                 "check_date": "2026-06-16",
-                "name": "The Pig and Whistle Pub",
-                "outdoor_seating": "no",
-                "phone": "+1 403-453-9995",
-                "website": "https://www.thepigandwhistlepub.com/"
+                "name": "Brewsters",
+                "outdoor_seating": "no"
             }
         },
         {
@@ -8224,7 +8139,9 @@
                 "addr:housenumber": "3115",
                 "addr:street": "11 Street SE",
                 "amenity": "bar",
+                "indoor_seating": "yes",
                 "name": "True Wild Distilling",
+                "outdoor_seating": "yes",
                 "website": "https://truewilddistilling.com/"
             }
         },
@@ -9298,6 +9215,8 @@
                 "building": "retail",
                 "cuisine": "coffee_shop",
                 "drive_through": "yes",
+                "internet_access": "yes",
+                "internet_access:fee": "no",
                 "name": "Tim Hortons",
                 "outdoor_seating": "no",
                 "takeaway": "yes"
@@ -11973,13 +11892,13 @@
                 "amenity": "fast_food",
                 "brand": "Little Caesars",
                 "brand:wikidata": "Q1393809",
-                "check_date": "2025-08-14",
-                "check_date:opening_hours": "2025-08-14",
+                "check_date": "2026-11-21",
+                "check_date:opening_hours": "2026-11-21",
                 "cuisine": "pizza",
                 "drive_through": "no",
                 "indoor_seating": "no",
                 "name": "Little Caesars",
-                "opening_hours": "Mo-Su 11:00-23:00",
+                "opening_hours": "Su-Th 11:00-22:00; Fr,Sa 11:00-23:00",
                 "outdoor_seating": "no",
                 "phone": "+1-403-252-3117",
                 "source": "Personal",
@@ -15588,10 +15507,17 @@
                 "addr:street": "Belmont Drive SW",
                 "addr:unit": "230",
                 "amenity": "restaurant",
+                "contact:instagram": "https://www.instagram.com/big.lillos",
                 "cuisine": "pizza",
-                "description": "Not yet open, opening date to be announced.",
+                "delivery": "yes",
+                "indoor_seating": "yes",
                 "name": "Big Lillo's Pizzeria",
-                "opening_hours": "closed"
+                "opening_hours": "Su 12:00-20:00; Tu-Th 12:00-21:00; Fr-Sa 12:00-22:00",
+                "outdoor_seating": "no",
+                "phone": "+1-587-900-7130",
+                "start_date": "2026-10-17",
+                "takeaway": "yes",
+                "website": "https://www.biglillos.com/"
             }
         },
         {
@@ -24044,8 +23970,8 @@
                             "lon": -114.1062153
                         },
                         {
-                            "lat": 51.0087208,
-                            "lon": -114.1063935
+                            "lat": 51.0087245,
+                            "lon": -114.1063939
                         },
                         {
                             "lat": 51.0087208,
@@ -148036,8 +147962,8 @@
                             "lon": -114.1062153
                         },
                         {
-                            "lat": 51.0087208,
-                            "lon": -114.1063935
+                            "lat": 51.0087245,
+                            "lon": -114.1063939
                         },
                         {
                             "lat": 51.0087208,
