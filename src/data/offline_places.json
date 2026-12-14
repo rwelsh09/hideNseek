@@ -2,7 +2,7 @@
     "version": 0.6,
     "generator": "Overpass API 0.7.62.11 87bfad18",
     "osm3s": {
-        "timestamp_osm_base": "2026-12-07T05:06:23Z",
+        "timestamp_osm_base": "2026-12-14T11:28:20Z",
         "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -3053,6 +3053,7 @@
                 "name": "McDonald's",
                 "opening_hours": "24/7",
                 "outdoor_seating": "no",
+                "smoking": "no",
                 "takeaway": "yes"
             }
         },
@@ -8242,12 +8243,20 @@
             "lat": 51.0264654,
             "lon": -114.0364742,
             "tags": {
+                "addr:city": "Calgary",
                 "addr:housenumber": "3115",
+                "addr:province": "AB",
                 "addr:street": "11 Street SE",
                 "amenity": "bar",
+                "description": "True Wild is Calgary's award-winning live-fire restaurant, cocktail bar, and working distillery, housed inside a restored 1911 electrical substation.",
+                "email": "info@truewilddistilling.com",
                 "indoor_seating": "yes",
                 "name": "True Wild Distilling",
+                "opening_hours": "Mo 17:00-22:00; Tu-Sa 11:30-22:00",
                 "outdoor_seating": "yes",
+                "phone": "+1-403-245-8269",
+                "reservation": "recommended",
+                "reservation:website": "https://www.opentable.ca/r/true-wild-distilling-reservations-calgary-1?restref=1360588&lang=en-CA",
                 "website": "https://truewilddistilling.com/"
             }
         },
@@ -13707,7 +13716,7 @@
                 "drive_through": "no",
                 "email": "dkim1004@gmail.com",
                 "name": "Tommy's Pizza",
-                "opening_hours": "Su-Th 16:00-22:00; Fr-Sa 16:00-22:00; Ph 16:00-21:00",
+                "opening_hours": "Su-Th 16:00-22:00; Fr-Sa 16:00-22:00; PH 16:00-21:00",
                 "phone": "+1-403-281-2868",
                 "website": "https://tommyspizza.ca/",
                 "website:menu": "https://tommyspizza.ca/pizza.html"
@@ -14644,31 +14653,6 @@
                 "opening_hours": "Mo-Th 10:00-24:00; Fr-Sa 10:00-02:00; Su 12:00-02:00",
                 "phone": "+1-403-984-3949",
                 "website": "https://cosmicpizza.ca/location/?l=41036261"
-            }
-        },
-        {
-            "type": "node",
-            "id": 11775951512,
-            "lat": 51.0850019,
-            "lon": -113.9566135,
-            "tags": {
-                "amenity": "restaurant",
-                "cuisine": "pizza",
-                "name": "Rio Pizza"
-            }
-        },
-        {
-            "type": "node",
-            "id": 11923920707,
-            "lat": 51.2039651,
-            "lon": -113.9921301,
-            "tags": {
-                "amenity": "fast_food",
-                "brand": "Sbarro",
-                "brand:wikidata": "Q2589409",
-                "cuisine": "pizza",
-                "name": "Sbarro",
-                "takeaway": "yes"
             }
         },
         {
