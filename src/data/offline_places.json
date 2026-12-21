@@ -1,8 +1,8 @@
 {
     "version": 0.6,
-    "generator": "Overpass API 0.7.62.11 87bfad18",
+    "generator": "Overpass API 0.7.62.4 2390de5a",
     "osm3s": {
-        "timestamp_osm_base": "2026-12-14T11:28:20Z",
+        "timestamp_osm_base": "2026-12-21T03:02:32Z",
         "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -617,19 +617,19 @@
                 "lon": -114.0879365
             },
             "nodes": [
-                3375128119, 3375128120, 7435864997, 12249802381, 3375128121,
-                3375128122, 5217160874, 3375128119
+                3375128119, 14497562102, 3375128120, 7435864997, 12249802381,
+                3375128121, 3375128122, 5217160874, 3375128119
             ],
             "tags": {
                 "addr:housenumber": "1133",
                 "addr:postcode": "T2N 3P4",
                 "addr:street": "Kensington Road NW",
                 "amenity": "cinema",
-                "building": "yes",
+                "building": "cinema",
                 "building:levels": "2",
                 "name": "Plaza Theatre",
                 "opening_hours": "Mo off; Tu-Sa 08:00-24:00; Su 10:00-23:00",
-                "phone": "+1 403-283-2222",
+                "phone": "+1-403-283-2222",
                 "screen": "1",
                 "website": "https://www.theplaza.ca/",
                 "wikidata": "Q38375500"
@@ -1423,6 +1423,26 @@
                 "operator:short": "CPL",
                 "operator:type": "public",
                 "operator:wikidata": "Q5019701"
+            }
+        },
+        {
+            "type": "node",
+            "id": 8454540809,
+            "lat": 51.0539581,
+            "lon": -114.0861187,
+            "tags": {
+                "addr:city": "Calgary",
+                "addr:housenumber": "273",
+                "addr:postcode": "T2N 1V5",
+                "addr:province": "Alberta",
+                "addr:street": "10 Street NW",
+                "amenity": "fast_food",
+                "brand": "McDonald's",
+                "brand:wikidata": "Q38076",
+                "cuisine": "burger",
+                "drive_through": "no",
+                "name": "McDonald's",
+                "takeaway": "yes"
             }
         },
         {
@@ -4118,7 +4138,12 @@
             "lat": 51.0373451,
             "lon": -114.1675857,
             "tags": {
+                "addr:housenumber": "1851",
+                "addr:street": "Sirocco Drive SW",
+                "addr:unit": "323",
                 "amenity": "pub",
+                "check_date": "2026-12-15",
+                "level": "0",
                 "name": "New Camp"
             }
         },
@@ -4757,17 +4782,6 @@
                 "amenity": "bar",
                 "name": "Toque International Lounge",
                 "website": "http://www.facebook.com/pages/Toque-International-Lounge/110716312346052"
-            }
-        },
-        {
-            "type": "node",
-            "id": 1792700217,
-            "lat": 51.071058,
-            "lon": -113.9826709,
-            "tags": {
-                "amenity": "pub",
-                "name": "Jamesons Irish Pub",
-                "website": "https://jamesonspubs.com/sunridge/"
             }
         },
         {
@@ -12800,9 +12814,11 @@
                 "brand:wikidata": "Q17111672",
                 "brand:wikipedia": "en:Panago",
                 "cuisine": "pizza",
+                "indoor_seating": "no",
                 "name": "Panago",
+                "outdoor_seating": "no",
                 "phone": "+1-866-310-0001",
-                "takeaway": "yes",
+                "takeaway": "only",
                 "website": "https://www.panago.com/"
             }
         },
@@ -15436,8 +15452,11 @@
                 "brand": "Pizza Hut",
                 "brand:wikidata": "Q191615",
                 "cuisine": "pizza",
+                "indoor_seating": "no",
                 "name": "Pizza Hut",
-                "opening_hours": "Su-We 10:00-23:00, Th 10:00-24:00, Fr,Sa 10:00-01:00"
+                "opening_hours": "Su-We 10:00-23:00, Th 10:00-24:00, Fr,Sa 10:00-01:00",
+                "outdoor_seating": "no",
+                "takeaway": "only"
             }
         },
         {
@@ -15862,6 +15881,18 @@
                 "amenity": "fast_food",
                 "cuisine": "pizza",
                 "name": "Classy Pizza 786"
+            }
+        },
+        {
+            "type": "node",
+            "id": 14497828213,
+            "lat": 51.0671289,
+            "lon": -114.0559101,
+            "tags": {
+                "amenity": "restaurant",
+                "cuisine": "pizza",
+                "name": "Capri Steak & Pizza House",
+                "website": "https://www.capristeakhouse.ca/"
             }
         },
         {
