@@ -1,8 +1,8 @@
 {
     "version": 0.6,
-    "generator": "Overpass API 0.7.62.4 2390de5a",
+    "generator": "Overpass API via overpass-rust v.0.3.6",
     "osm3s": {
-        "timestamp_osm_base": "2026-12-21T03:02:32Z",
+        "timestamp_osm_base": "2026-12-28T03:49:23Z",
         "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
     },
     "elements": [
@@ -215,8 +215,10 @@
                 "addr:postcode": "T1Y 6J4",
                 "addr:street": "26 Avenue NE",
                 "amenity": "hospital",
+                "check_date:internet_access": "2026-12-23",
                 "emergency": "yes",
                 "healthcare": "hospital",
+                "internet_access": "wlan;wired;terminal",
                 "name": "Peter Lougheed Centre",
                 "old_name": "Peter Lougheed Centre of the Calgary General Hospital",
                 "operator": "Alberta Health Services",
@@ -973,7 +975,9 @@
                 "check_date": "2025-09-06",
                 "cuisine": "burger",
                 "drive_through": "yes",
+                "indoor_seating": "yes",
                 "name": "McDonald's",
+                "outdoor_seating": "no",
                 "takeaway": "yes",
                 "website": "http://www.mcdonalds.ca/"
             }
@@ -9292,7 +9296,9 @@
                 "building": "retail",
                 "cuisine": "coffee_shop",
                 "drive_through": "yes",
+                "indoor_seating": "yes",
                 "name": "Tim Hortons",
+                "outdoor_seating": "no",
                 "takeaway": "yes",
                 "website": "https://www.timhortons.com/"
             }
@@ -11695,8 +11701,10 @@
                 "brand": "Chuck E. Cheese",
                 "brand:wikidata": "Q2438391",
                 "cuisine": "pizza",
+                "indoor_seating": "yes",
                 "leisure": "amusement_arcade",
                 "name": "Chuck E. Cheese",
+                "outdoor_seating": "no",
                 "website": "https://locations.chuckecheese.com/ca/ab/calgary/2612-32-street-northeast"
             }
         },
@@ -15014,8 +15022,10 @@
                 "addr:province": "AB",
                 "addr:street": "16 Avenue NW",
                 "amenity": "restaurant",
-                "check_date": "2025-09-27",
+                "check_date": "2026-12-27",
+                "check_date:diet:vegetarian": "2026-12-27",
                 "cuisine": "pizza",
+                "diet:vegetarian": "no",
                 "indoor_seating": "no",
                 "name": "Great Canadian Pizza",
                 "opening_hours": "Mo-Su 10:30-23:00",
